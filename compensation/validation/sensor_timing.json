@@ -1,0 +1,63 @@
+{
+  "fit_trials": 97,
+  "clock": "ROS message header stamp to board wall-clock receipt; same robot.",
+  "metrics": {
+    "raw": {
+      "trial_hz_p10_p50_p90": [
+        48.580372,
+        48.609498,
+        48.655831
+      ],
+      "source_interval_s_p10_p50_p90": [
+        0.020405,
+        0.020514,
+        0.020733
+      ],
+      "source_to_receipt_s_p10_p50_p90": [
+        0.001154,
+        0.001256,
+        0.001434
+      ],
+      "latencies_outside_0_to_1_s": 0,
+      "valid_latencies": 94310
+    },
+    "attitude": {
+      "trial_hz_p10_p50_p90": [
+        48.580229,
+        48.609498,
+        48.655831
+      ],
+      "source_interval_s_p10_p50_p90": [
+        0.020405,
+        0.020514,
+        0.020733
+      ],
+      "source_to_receipt_s_p10_p50_p90": [
+        0.002084,
+        0.002326,
+        0.003211
+      ],
+      "latencies_outside_0_to_1_s": 0,
+      "valid_latencies": 94307
+    },
+    "trajectory": {
+      "trial_hz_p10_p50_p90": [
+        9.998979,
+        10.02049,
+        10.039044
+      ],
+      "source_interval_s_p10_p50_p90": [
+        0.098901,
+        0.099931,
+        0.100937
+      ],
+      "source_to_receipt_s_p10_p50_p90": [
+        0.106521,
+        0.126223,
+        0.146401
+      ],
+      "latencies_outside_0_to_1_s": 0,
+      "valid_latencies": 19436
+    }
+  }
+}

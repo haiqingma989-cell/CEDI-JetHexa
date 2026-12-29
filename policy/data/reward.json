@@ -1,0 +1,17 @@
+{
+  "progress_points": 72.0,
+  "stop_near": 0.0,
+  "stop_far": 72,
+  "near_margin_m": 0.03,
+  "far_margin_m": 0.07,
+  "arrival_bonus": 40.0,
+  "arrival_heading_cost": 0.75,
+  "invalid_cost": 20.0,
+  "unsafe_cost": 40.0,
+  "lateral_points_per_cm_s": 0.125,
+  "heading_points_per_deg_s": 0.05,
+  "heading_deadband_deg": 0.5,
+  "timing_points_per_s": 1.0,
+  "guard_m": 0.01,
+  "time_points_per_s": 0.2
+}

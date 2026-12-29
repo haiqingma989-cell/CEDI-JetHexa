@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(jethexa_fault_backend)
+find_package(ignition-gazebo6 REQUIRED)
+find_package(ignition-plugin1 REQUIRED COMPONENTS register)
+add_library(jethexa_fault_backend SHARED FaultSystem.cc)
+target_compile_features(jethexa_fault_backend PRIVATE cxx_std_17)
+target_link_libraries(jethexa_fault_backend PRIVATE ignition-gazebo6::ignition-gazebo6 ignition-plugin1::register)

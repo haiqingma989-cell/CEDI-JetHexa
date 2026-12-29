@@ -1,0 +1,132 @@
+{
+  "nominal": {
+    "stroke": 1.0,
+    "side": 0.0,
+    "middle": 1.0,
+    "trim": 0.0,
+    "lift": 1.0,
+    "middle_height": 0.0
+  },
+  "cells": {
+    "LF_80": {
+      "actuator": {
+        "stroke": 1.08,
+        "side": 0.035,
+        "middle": 1.08,
+        "trim": -0.03,
+        "lift": 1.02,
+        "middle_height": 0.0
+      }
+    },
+    "LF_60": {
+      "actuator": {
+        "stroke": 1.0,
+        "side": 0.0,
+        "middle": 1.0,
+        "trim": 0.0,
+        "lift": 1.0,
+        "middle_height": 0.0
+      }
+    },
+    "LF_40": {
+      "actuator": {
+        "stroke": 1.08,
+        "side": -0.035,
+        "middle": 0.94,
+        "trim": 0.03,
+        "lift": 0.96,
+        "middle_height": 0.0
+      }
+    },
+    "LF_20": {
+      "actuator": {
+        "stroke": 0.96,
+        "side": -0.25,
+        "middle": 1.12,
+        "trim": 0.02,
+        "lift": 1.15,
+        "middle_height": 0.0
+      }
+    },
+    "LM_80": {
+      "actuator": {
+        "stroke": 1.08,
+        "side": 0.035,
+        "middle": 1.08,
+        "trim": -0.03,
+        "lift": 1.02,
+        "middle_height": 0.0
+      }
+    },
+    "LM_60": {
+      "actuator": {
+        "stroke": 1.1,
+        "side": 0.07,
+        "middle": 1.12,
+        "trim": -0.045,
+        "lift": 1.04,
+        "middle_height": 0.0
+      }
+    },
+    "LM_40": {
+      "actuator": {
+        "stroke": 1.08,
+        "side": 0.19,
+        "middle": 1.08,
+        "trim": -0.03,
+        "lift": 1.02,
+        "middle_height": 0.0
+      }
+    },
+    "LM_20": {
+      "actuator": {
+        "stroke": 1.08,
+        "side": 0.19,
+        "middle": 1.08,
+        "trim": -0.03,
+        "lift": 1.02,
+        "middle_height": 0.0
+      }
+    },
+    "LR_80": {
+      "actuator": {
+        "stroke": 1.08,
+        "side": 0.035,
+        "middle": 1.08,
+        "trim": -0.03,
+        "lift": 1.02,
+        "middle_height": 0.0
+      }
+    },
+    "LR_60": {
+      "actuator": {
+        "stroke": 1.0,
+        "side": 0.0,
+        "middle": 1.0,
+        "trim": 0.0,
+        "lift": 1.0,
+        "middle_height": 0.0
+      }
+    },
+    "LR_40": {
+      "actuator": {
+        "stroke": 1.0,
+        "side": 0.0,
+        "middle": 1.0,
+        "trim": 0.0,
+        "lift": 1.0,
+        "middle_height": 0.0
+      }
+    },
+    "LR_20": {
+      "actuator": {
+        "stroke": 1.08,
+        "side": -0.035,
+        "middle": 0.94,
+        "trim": 0.03,
+        "lift": 0.96,
+        "middle_height": 0.0
+      }
+    }
+  }
+}
